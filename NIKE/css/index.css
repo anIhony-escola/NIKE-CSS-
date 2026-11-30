@@ -1,0 +1,82 @@
+/*Variablesde color para asignar colores más rapido*/
+:root{
+    --primario: #faf6e9;
+    --secundario: #a8a8a8;
+    --fondo: #f3f5f7;
+    --texto: #09251C;
+}
+
+/*Selector Universal*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Quicksand", sans-serif;
+}
+header{
+    display: flex;
+    justify-content: center;
+    color: var(--texto);
+    border-color: #09251C;
+}
+/*Selector de tipo - selecciona las etiquets html*/
+body {
+    background-color: var(--fondo);
+    color: var(--texto);
+    line-height: 1.6;
+}
+nav{
+    background-color: linear-gradient(135deg, #0f3e4d);
+    padding: 15px 30px;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px;
+    margin-bottom: 30px;
+}
+/*Selector de clase: Selecciona elementos html en grupo*/
+.nav-enlace{
+    color: var(--texto);
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 400;
+    padding: 8px 16px;
+    font-size: 20px;
+}
+.nav-enlace:hover{
+    color: var(--secundario);
+}
+.contenedor-principal{
+    display: flex;
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.parrafo{
+    background-color: var(--primario);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 10px;
+    min-height: 500px;
+    border-top: 5px solid var(--secundario);
+}
+/*Selector de id*/
+#contenedor-aside{
+    background-color: var(--primario);
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 5px 10px;
+    min-height: 35px;
+    border-top: 5px solid var(--secundario);
+}
+#pie-imagen{
+    color: var(--texto);
+    font-size: 1rem;
+    text-align: center;
+}
+footer{
+    margin-top: 40px;
+    padding: 30px;
+    background-color: cadetblue;
+}
